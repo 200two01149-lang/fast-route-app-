@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100d12">
+<title>OC ATELIER — ELIAS VANE</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Noto+Serif+KR:wght@300;400;500;600&display=swap');
+:root{--bg:#100d12;--panel:#19141c;--panel2:#211923;--line:#59404c;--gold:#c7a878;--muted:#b5a8ae;--text:#f1e9e7;--wine:#71394b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 70% 0%,#38202d 0%,transparent 38%),var(--bg);color:var(--text);font-family:"Noto Serif KR",serif;font-weight:300;letter-spacing:.02em}
+a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+.topbar{height:72px;border-bottom:1px solid #ffffff16;display:flex;align-items:center;justify-content:space-between}
+.brand{font-family:"Cormorant Garamond",serif;letter-spacing:.22em;color:var(--gold);font-size:19px}.nav{display:flex;gap:28px;color:#c9bbc0;font-size:12px;letter-spacing:.12em}.nav a:hover{color:var(--gold)}
+.hero{min-height:690px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:50px;padding:65px 0 80px}
+.eyebrow{font-size:10px;letter-spacing:.32em;color:var(--gold);text-transform:uppercase}
+h1{font:500 clamp(54px,8vw,100px)/.9 "Cormorant Garamond",serif;letter-spacing:.015em;margin:22px 0 14px}
+.korean-name{font-size:14px;letter-spacing:.5em;color:#d7c4c2;margin:0 0 30px}
+.intro{max-width:440px;color:#c6b8bd;line-height:2.15;font-size:13px}
+.rule{height:1px;width:75px;background:var(--gold);margin:30px 0}
+.meta{display:flex;gap:26px;flex-wrap:wrap;margin-top:30px}.meta div{font-size:11px;color:var(--muted)}.meta b{display:block;color:var(--gold);font:500 22px "Cormorant Garamond",serif;margin-bottom:4px}
+.portrait{min-height:510px;position:relative;display:grid;place-items:center}
+.portrait-frame{width:min(100%,410px);height:510px;border:1px solid #9d7d67;position:relative;padding:12px}
+.portrait-frame:before,.portrait-frame:after{content:"✦";position:absolute;color:var(--gold);font-size:18px;background:var(--bg);padding:0 8px;z-index:2}
+.portrait-frame:before{top:-12px;left:18px}.portrait-frame:after{bottom:-12px;right:18px}
+.art{height:100%;overflow:hidden;position:relative;background:linear-gradient(160deg,#49303b,#17131b 58%,#0b090e)}
+.moon{position:absolute;width:230px;height:230px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#d9c4a3,#967c75 55%,#4a3540 72%);top:55px;left:50%;transform:translateX(-50%);opacity:.72;box-shadow:0 0 80px #c59a7633}
+.silhouette{position:absolute;bottom:-50px;left:50%;transform:translateX(-50%);width:260px;height:390px;background:linear-gradient(110deg,#17111b,#31202b 48%,#0d0b12);clip-path:polygon(42% 0,58% 0,66% 10%,75% 18%,71% 28%,90% 52%,100% 100%,0 100%,10% 52%,29% 28%,25% 18%,34% 10%);filter:drop-shadow(0 0 20px #000)}
+.face{position:absolute;top:135px;left:50%;transform:translateX(-50%);width:90px;height:145px;border-radius:48% 48% 44% 44%;background:linear-gradient(90deg,#b18b7f,#e0b9a5 48%,#8e6a69);z-index:1}
+.hair{position:absolute;top:112px;left:50%;transform:translateX(-50%);width:145px;height:210px;background:#171018;border-radius:55% 55% 35% 35%;clip-path:polygon(10% 0,90% 0,100% 100%,73% 78%,62% 38%,50% 70%,35% 35%,22% 100%,0 100%);z-index:2}
+.eye{position:absolute;top:205px;left:calc(50% - 22px);width:8px;height:3px;background:#6f3446;z-index:3;box-shadow:36px 0 #6f3446}
+.art-label{position:absolute;bottom:22px;left:0;right:0;text-align:center;font:italic 17px "Cormorant Garamond",serif;color:#d8c5b0;letter-spacing:.2em;z-index:4}
+.corner{position:absolute;color:#d4b88e;font:24px "Cormorant Garamond",serif;opacity:.8}.c1{top:20px;left:22px}.c2{top:20px;right:22px}.c3{bottom:20px;left:22px}.c4{bottom:20px;right:22px}
+section{padding:78px 0;border-top:1px solid #ffffff12}.section-head{text-align:center;margin-bottom:42px}.section-head h2{font:500 42px "Cormorant Garamond",serif;color:var(--gold);margin:10px 0}.section-head p{font-size:11px;color:var(--muted);letter-spacing:.12em}
+.profile-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.info{background:linear-gradient(145deg,#211923,#17131a);border:1px solid #ffffff14;padding:22px}.info span{font-size:10px;color:var(--gold);letter-spacing:.18em}.info strong{display:block;font:500 23px "Cormorant Garamond",serif;margin-top:8px}
+.story{max-width:720px;margin:auto;text-align:center;color:#c9bdc0;line-height:2.3;font-size:13px}.story .drop{font:60px "Cormorant Garamond",serif;color:var(--gold);float:left;line-height:1;margin:8px 12px 0 0}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.gallery button{border:1px solid #ffffff20;padding:0;background:#1b151e;cursor:pointer;overflow:hidden;aspect-ratio:4/5;position:relative}.gallery button:hover{border-color:var(--gold)}.gallery-art{height:100%;display:grid;place-items:center;font:italic 28px "Cormorant Garamond",serif;color:#d4b88e;background:radial-gradient(circle at 50% 35%,#78505a,#251b28 55%,#100d12)}.gallery button:nth-child(2) .gallery-art{background:radial-gradient(circle at 65% 35%,#89735c,#34232b 58%,#100d12)}.gallery button:nth-child(3) .gallery-art{background:radial-gradient(circle at 40% 30%,#6b536d,#211b2b 58%,#100d12)}
+.relation{display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap}.person{border:1px solid var(--line);padding:20px 28px;text-align:center;min-width:155px;background:#1b151e}.person b{display:block;font:500 22px "Cormorant Garamond",serif;color:var(--gold)}.person small{font-size:10px;color:var(--muted)}.linkline{color:var(--gold);font-size:12px;letter-spacing:.1em}
+.secret-box{max-width:650px;margin:auto;border:1px solid var(--line);background:#1b151e;padding:30px;text-align:center}.secret-box p{color:var(--muted);font-size:12px;line-height:2}.secret-box input{background:#100d12;border:1px solid var(--line);padding:12px;color:var(--text);width:min(230px,100%);outline:none}.secret-box button,.cta{background:var(--gold);border:0;color:#171018;padding:12px 22px;cursor:pointer;font-size:11px;letter-spacing:.12em}.secret-content{display:none;margin-top:20px;color:#d6c3c4;font-size:13px;line-height:2}
+footer{padding:35px 0;text-align:center;color:#85767d;font:italic 15px "Cormorant Garamond",serif;letter-spacing:.15em;border-top:1px solid #ffffff12}
+.modal{display:none;position:fixed;inset:0;background:#080609ed;z-index:10;place-items:center;padding:20px}.modal.open{display:grid}.modal-card{max-width:600px;width:100%;background:#211923;border:1px solid var(--gold);padding:40px;text-align:center}.modal-card button{margin-top:20px;background:none;border:1px solid var(--gold);color:var(--gold);padding:10px 20px;cursor:pointer}
+@media(max-width:720px){.nav{gap:12px;font-size:9px}.hero{grid-template-columns:1fr;padding:55px 0;gap:35px}.hero-copy{order:1}.portrait{order:0;min-height:400px}.portrait-frame{height:400px;width:min(100%,330px)}.moon{width:180px;height:180px}.face{top:115px}.hair{top:92px}.silhouette{height:320px}.profile-grid{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(2,1fr)}section{padding:58px 0}.section-head h2{font-size:35px}}
+@media(max-width:420px){.nav a:nth-child(3){display:none}.wrap{width:calc(100% - 28px)}.profile-grid{gap:8px}.info{padding:16px}.gallery{gap:8px}}
+</style>
+</head>
+<body>
+<header class="topbar wrap">
+  <a class="brand" href="#">OC ATELIER</a>
+  <nav class="nav"><a href="#profile">PROFILE</a><a href="#story">STORY</a><a href="#gallery">GALLERY</a><a href="#relation">RELATION</a></nav>
+</header>
+<main>
+  <div class="hero wrap">
+    <div class="hero-copy">
+      <div class="eyebrow">The Nocturne Archive · No. 017</div>
+      <h1>ELIAS<br>VANE</h1>
+      <p class="korean-name">엘리어스 베인</p>
+      <p class="intro">“달이 잠든 밤에도, 누군가는 기억을 지키고 있다.”<br><br>오래된 저택의 기록관리인. 무심하고 조용하지만, 잊힌 이름과 약속만큼은 결코 놓치지 않는다.</p>
+      <div class="rule"></div>
+      <div class="meta"><div><b>31</b>AGE</div><div><b>178 cm</b>HEIGHT</div><div><b>10.31</b>BIRTHDAY</div></div>
+    </div>
+    <div class="portrait">
+      <div class="portrait-frame"><div class="art"><div class="moon"></div><div class="silhouette"></div><div class="face"></div><div class="hair"></div><div class="eye"></div><div class="art-label">Keeper of Forgotten Names</div><i class="corner c1">✧</i><i class="corner c2">✧</i><i class="corner c3">✧</i><i class="corner c4">✧</i></div></div>
+    </div>
+  </div>
+
+  <section id="profile"><div class="wrap"><div class="section-head"><div class="eyebrow">Character dossier</div><h2>Profile</h2><p>ABOUT THE CHARACTER</p></div>
+    <div class="profile-grid">
+      <div class="info"><span>NAME</span><strong>Elias Vane</strong></div><div class="info"><span>AGE</span><strong>31 years old</strong></div><div class="info"><span>GENDER</span><strong>Male</strong></div>
+      <div class="info"><span>OCCUPATION</span><strong>Archivist</strong></div><div class="info"><span>SPECIES</span><strong>Human?</strong></div><div class="info"><span>LIKES</span><strong>Old books, rain</strong></div>
+    </div>
+  </div></section>
+
+  <section id="story"><div class="wrap"><div class="section-head"><div class="eyebrow">A fragment of his life</div><h2>Story</h2><p>THE THINGS LEFT UNSAID</p></div>
+    <div class="story"><span class="drop">“</span>그는 오래된 저택의 가장 깊은 서고에서 일한다. 그곳에는 세상에서 잊힌 사람들의 이름이 책장마다 빼곡히 적혀 있다. 엘리어스는 매일 밤 한 권의 책을 펼쳐 이름을 읽고, 잉크가 바래지 않도록 조심스럽게 기록을 덧쓴다. 누구를 위해 이 일을 시작했는지, 정작 자신은 기억하지 못한다.</div>
+  </div></section>
+
+  <section id="gallery"><div class="wrap"><div class="section-head"><div class="eyebrow">Visual collection</div><h2>Gallery</h2><p>FRAGMENTS & MEMORIES</p></div>
+    <div class="gallery"><button data-title="Portrait — Midnight"><div class="gallery-art">Portrait I</div></button><button data-title="The Old Library"><div class="gallery-art">The Library</div></button><button data-title="A Letter Never Sent"><div class="gallery-art">Unsent Letter</div></button></div>
+    <p style="text-align:center;color:#8f8087;font-size:10px;margin-top:18px">* 샘플용 이미지 영역입니다. 실제 납품 시 고객 제공 일러스트로 교체됩니다.</p>
+  </div></section>
+
+  <section id="relation"><div class="wrap"><div class="section-head"><div class="eyebrow">Connected fates</div><h2>Relation</h2><p>PEOPLE IN HIS STORY</p></div>
+    <div class="relation"><div class="person"><b>Elias Vane</b><small>THE ARCHIVIST</small></div><div class="linkline">— old promise —</div><div class="person"><b>???</b><small>THE LOST NAME</small></div></div>
+  </div></section>
+
+  <section id="secret"><div class="wrap"><div class="section-head"><div class="eyebrow">Restricted archive</div><h2>Classified</h2><p>FOR YOUR EYES ONLY</p></div>
+    <div class="secret-box"><p>이 기록은 열람이 제한되어 있습니다.<br>샘플 비밀번호 <b style="color:var(--gold)">moonlight</b> 를 입력해 보세요.</p><input id="pass" type="password" placeholder="Enter archive password"><button onclick="unlock()">UNLOCK</button><div class="secret-content" id="secretContent">그가 기록하는 이름 중 마지막 한 줄은 언제나 비어 있다. 그 빈칸에는 엘리어스 자신의 이름이 들어갈 예정이라고 한다.</div><p id="error" style="color:#d18b91"></p></div>
+  </div></section>
+</main>
+<footer>OC ATELIER · A LITTLE WORLD, MADE FOR ONE</footer>
+<div class="modal" id="modal"><div class="modal-card"><div class="eyebrow">Gallery archive</div><h2 id="modalTitle" style="font:32px 'Cormorant Garamond',serif;color:var(--gold)"></h2><p style="color:var(--muted);font-size:12px">샘플 갤러리 미리보기입니다.</p><button onclick="closeModal()">CLOSE</button></div></div>
+<script>
+document.querySelectorAll('.gallery button').forEach(btn=>btn.addEventListener('click',()=>{document.getElementById('modalTitle').textContent=btn.dataset.title;document.getElementById('modal').classList.add('open')}));
+function closeModal(){document.getElementById('modal').classList.remove('open')}
+document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
+function unlock(){const ok=document.getElementById('pass').value==='moonlight';document.getElementById('secretContent').style.display=ok?'block':'none';document.getElementById('error').textContent=ok?'':'비밀번호가 올바르지 않습니다.'}
+</script>
+</body>
+</html>
